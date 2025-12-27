@@ -1,0 +1,12 @@
+[workspace]
+members = [
+    "scheduler-core",
+    "scheduler-encoder",
+    "scheduler-decoder",
+    "scheduler-rest",
+    "sched-satellite-ext",
+]
+default-members = [
+    "scheduler-rest",
+]
+resolver = "2"

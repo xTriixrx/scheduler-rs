@@ -1,0 +1,5 @@
+plans/
+target/
+.DS_Store
+Cargo.lock
+execute-scheduler.sh

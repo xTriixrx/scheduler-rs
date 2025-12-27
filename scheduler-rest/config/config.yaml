@@ -1,0 +1,8 @@
+# 443 for HTTPS
+rest_port: 80
+slot_interval_minutes: 5
+resources_path: resources.yaml
+extensions:
+  - id: satellite
+    path: ../../target/debug/libsched_satellite_ext.dylib
+    enabled: true
